@@ -38,7 +38,7 @@ Overriding the default constant values can be as simple as including this line o
 If you expect any of your scripts to be included in others, which may also serve as point of entry for an Able Polecat service, page, etc, this code is a better practice so as to avoid errors triggered by attempting to redefine a constant:
 
 `if (!defined('ABLE_POLECAT_ROOT')) {
-  define('ABLE_POLECAT_ROOT', dirname(__DIR__)); \
+  define('ABLE_POLECAT_ROOT', dirname(__DIR__));
 }`
 
 This pattern should be repeated for any of the path constants which follow.
@@ -63,3 +63,5 @@ In any event, whether you use the default directory structure or not, you should
 `chmod -R a+w /var/www/html/polecat/files`
 
 ### usr
+
+The constant **ABLE_POLECAT_USR** defines the full path to the top-level directory of the secondary project directory hierarchy; the one, which contains third-party class libraries and modules, and other code. As with the other essential directories above, this one can be defined at the beginning of your script.
