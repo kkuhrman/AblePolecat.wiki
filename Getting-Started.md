@@ -10,15 +10,37 @@ See [The Able Polecat Core](https://github.com/kkuhrman/AblePolecat/wiki/The-Abl
 
 ## Create the end point on your web server
 
-Setup a virtual host or use a canonical URL to direct users to the Able Polecat point of entry, which is the index.php file in the top-level directory of the core project (hence ABLE_POLECAT_CORE).
+Setup a virtual host or use a canonical URL to direct users to the Able Polecat point of entry, which is the index.php file in the top-level directory of the core project (hence ABLE_POLECAT_ROOT).
 
 If the URL for your end point is http://www.example.com and you define a virtual host for this URL on your web server to set the document root at /var/www/html, this becomes the top-level folder for your instance of Able Polecat installation as well.
 
 It is possible to override the default project directory structure and instructions on how to go about this are provided later.
 
-## Step One - Get the Project
+## Get the Project
 
 The Able Polecat Project is available on GitHub: [Able Polecat](https://github.com/kkuhrman/AblePolecat)
 
-If, you plan to maintain the default directory structure. either clone the project using Git or unzip the downloaded archive archive in your document root. Otherwise, clone the project extract the archive in whatever directory suits you.
+If, you plan to maintain the default directory structure, either clone the project using Git or unzip the downloaded archive archive in your document root. Otherwise, clone the project extract the archive in whatever directory suits you.
+
+## Setup your project directory structure
+
+The default Able Polecat core project directory structure comprises several sub-directories and files. The 'core' sub-directory contains the core class library and should not be modified in any way as this could adversely effect proper functioning of the framework. The rest serve as a template for how to configure your own project directory structure.
+
+### Document Root and Able Polecat Root
+
+Your project's document root (e.g. the top-level directory in a virtual host) may be the same as the top-level directory of the Able Polecat core project. But chances are this is not the case.
+
+As mentioned above, the main point of entry for your Able Polecat project is considered the "Able Polecat Root" and is defined by the constant **ABLE_POLECAT_ROOT** in the project. By default, this constant is defined at the beginning of index.php in the top-level directory of the core project, but the only hard and fast rule is that it be defined as the full path to the parent directory of the script which defines the main point of entry to your Able Polecat project, be that a web service, a web page or a script which handles URL rewrites based on request parameters.
+
+Overriding the default constant values can be as simple as including this line of code in your script prior to calling the main bootstrap routine:
+`define('ABLE_POLECAT_ROOT', __DIR__);`
+
+If you expect any of your scripts to be included in others, which may also serve as point of entry for an Able Polecat service, page, etc, this code is a better practice so as to avoid errors triggered by attempting to redefine a constant:
+`if (!defined('ABLE_POLECAT_ROOT')) {
+  define('ABLE_POLECAT_ROOT', dirname(__DIR__));
+}`
+
+This pattern should be repeated for any of the path constants which follow.
+
+### core
 
