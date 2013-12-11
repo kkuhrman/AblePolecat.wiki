@@ -56,7 +56,9 @@ The constant **ABLE_POLECAT_ETC** defines the full path to the directory contain
 The constant **ABLE_POLECAT_FILES** defines the full path to the directory Variable files directory. This constant is used to locate files with content expected to continually change during normal operation of the system, such as logs. It must define the full path to a directory, for which the web agent has read and write privileges if other than ABLE_POLECAT_ROOT/files.
 
 In any event, whether you use the default directory structure or not, you should change ownership and access rights to this directory to allow read/write by the web server and anonymous users. For example:
+
 `chown -R apache:apache /var/www/html/polecat/files`
+
 `chmod -R a+w /var/www/html/polecat/files`
 
 ### usr
