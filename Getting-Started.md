@@ -36,11 +36,14 @@ Overriding the default constant values can be as simple as including this line o
 `define('ABLE_POLECAT_ROOT', __DIR__);`
 
 If you expect any of your scripts to be included in others, which may also serve as point of entry for an Able Polecat service, page, etc, this code is a better practice so as to avoid errors triggered by attempting to redefine a constant:
-`if (!defined('ABLE_POLECAT_ROOT')) {
 
+`
+
+if (!defined('ABLE_POLECAT_ROOT')) {
   define('ABLE_POLECAT_ROOT', dirname(__DIR__));
+}
 
-}`
+`
 
 This pattern should be repeated for any of the path constants which follow.
 
