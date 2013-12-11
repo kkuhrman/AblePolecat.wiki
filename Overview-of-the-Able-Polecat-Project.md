@@ -1,5 +1,3 @@
-## Overview
-
 Able Polecat is a message-based middleware solution written in PHP intended to 
 provide an affordable and effective means of integrating small to medium size 
 businesses information systems.
