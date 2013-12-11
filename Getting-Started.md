@@ -47,5 +47,16 @@ This pattern should be repeated for any of the path constants which follow.
 The constant **ABLE_POLECAT_CORE** defines the full path to the top-level directory of the Able Polecat core class library. If you plan to locate the core class library anywhere other than the default project 
 directory - for example, you wish to share the class library across more than one project - you should override this definition in the same manner as described above.
 
-## etc
- * anywhere other than ABLE_POLECAT_ROOT/core.
+### etc
+
+The constant **ABLE_POLECAT_ETC** defines the full path to the directory containing host-specific system-wide configuration files directory. This constant is used to locate the server configuration file and must define the full path of the parent of the conf directory if other than ABLE_POLECAT_ROOT/etc/conf.
+
+### files
+
+The constant **ABLE_POLECAT_FILES** defines the full path to the directory Variable files directory. This constant is used to locate files with content expected to continually change during normal operation of the system, such as logs. It must define the full path to a directory, for which the web agent has read and write privileges if other than ABLE_POLECAT_ROOT/files.
+
+In any event, whether you use the default directory structure or not, you should change ownership and access rights to this directory to allow read/write by the web server and anonymous users. For example:
+`chown -R apache:apache /var/www/html/polecat/files`
+`chmod -R a+w /var/www/html/polecat/files`
+
+### usr
