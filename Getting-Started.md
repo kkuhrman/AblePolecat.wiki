@@ -65,3 +65,8 @@ In any event, whether you use the default directory structure or not, you should
 ### usr
 
 The constant **ABLE_POLECAT_USR** defines the full path to the top-level directory of the secondary project directory hierarchy; the one, which contains third-party class libraries and modules, and other code. As with the other essential directories above, this one can be defined at the beginning of your script.
+
+## Create and configure the application database
+
+@todo
+
