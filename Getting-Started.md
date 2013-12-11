@@ -44,3 +44,8 @@ This pattern should be repeated for any of the path constants which follow.
 
 ### core
 
+The constant **ABLE_POLECAT_CORE** defines the full path to the top-level directory of the Able Polecat core class library. If you plan to locate the core class library anywhere other than the default project 
+directory - for example, you wish to share the class library across more than one project - you should override this definition in the same manner as described above.
+
+## etc
+ * anywhere other than ABLE_POLECAT_ROOT/core.
