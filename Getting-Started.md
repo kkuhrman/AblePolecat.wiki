@@ -39,7 +39,7 @@ If you expect any of your scripts to be included in others, which may also serve
 
 `if (!defined('ABLE_POLECAT_ROOT')) {
   define('ABLE_POLECAT_ROOT', dirname(__DIR__)); \
-}'
+}`
 
 This pattern should be repeated for any of the path constants which follow.
 
