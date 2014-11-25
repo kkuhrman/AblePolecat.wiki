@@ -12,11 +12,11 @@ The following option settings should be made in the `<directory>` section for yo
 ### Rewrite Rule
 
 The following directives should provide for clean urls and ensure that all web requests are processed through the index file:
-`    <IfModule mod_rewrite.c>
+     `<IfModule mod_rewrite.c>
          RewriteEngine On
          RewriteRule "(^|/)\." - [F]
          RewriteCond %{REQUEST_FILENAME} !-f
          RewriteCond %{REQUEST_FILENAME} !-d
          RewriteCond %{REQUEST_URI} !=/.(js|ico|gif|jpg|png|css|html)$
          RewriteRule ^ /index.php [L]
-     </IfModule>`
+      </IfModule>`
