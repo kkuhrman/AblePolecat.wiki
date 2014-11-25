@@ -5,6 +5,6 @@ It is believed that the most efficient web server configuration can be made in t
 ### Options
 
 The following option settings should be made in the `<directory>` section for your virtual host in httpd.conf or httpd.include or in an .htaccess file added to the root directory of your web site.
-Options -Indexes
-Options +FollowSymLinks
-Options +MultiViews
+- Options -Indexes
+- Options +FollowSymLinks
+- Options +MultiViews
