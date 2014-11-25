@@ -40,6 +40,10 @@ In the example above, polecat will be the name of your alias (e.g. http://localh
 
 Able Polecat requires some early binding as regards project directory structure.
 
+### Core Class Library
+
+The Able Polecat core class library should be copied intact directly under your project's root directory (e.g. if _./project_ is your project's root directory the core class library should reside in _./projects/core_).
+
 @todo: project/etc/polecat/path.php
 
 @todo: project/etc/polecat/conf/host.xml
