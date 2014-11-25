@@ -14,3 +14,7 @@ Able Polecat was built from the ground up to run on a LAMP, MAMP or WAMP technol
 ### PHP Extensions
 
 -- php_pdo_mysql
+
+## Setting Up an Able Polecat Project
+
+-- [Configuring the Environment](https://github.com/kkuhrman/AblePolecat/wiki/Environment-Configuration)
