@@ -38,6 +38,8 @@ In the example above, polecat will be the name of your alias (e.g. http://localh
 
 ## Directory Structure
 
+Able Polecat requires some early binding as regards project directory structure.
+
 @todo: project/etc/polecat/path.php
 
 @todo: project/etc/polecat/conf/host.xml
