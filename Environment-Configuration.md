@@ -20,4 +20,12 @@ The following directives should provide for clean urls and ensure that all web r
          RewriteCond %{REQUEST_FILENAME} !-d
          RewriteCond %{REQUEST_URI} !=/.(js|ico|gif|jpg|png|css|html)$
          RewriteRule ^ /index.php [L]
-      </IfModule>
+     </IfModule>
+
+If your project will be in your web servers web root (e.g. _/var/www/htdocs_)or  a directory associated with a virtual host, no additional rules should be needed. If you intend to use an alias, as is common with many local development environments, the following directive will likely also be needed:
+
+     <IfModule mod_rewrite.c>
+         RewriteBase /polecat
+     </IfModule>
+
+In the example above, polecat will be the name of your alias (e.g. http://localhost/polecat).
