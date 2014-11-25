@@ -35,3 +35,15 @@ If your project will be in your web servers web root (e.g. _/var/www/htdocs_)or 
      </IfModule>
 
 In the example above, polecat will be the name of your alias (e.g. http://localhost/polecat).
+
+## Directory Structure
+
+@todo: project/etc/polecat/path.php
+
+@todo: project/etc/polecat/conf/host.xml
+
+@todo: project/index.php
+
+@todo: project/.htaccess
+
+@todo: project/core
