@@ -1,6 +1,6 @@
 ## Getting Started
 
-The best place to get started with your Able Polecat project is the Getting Started section.
+The best place to get started with your Able Polecat project is the [Getting Started](https://github.com/kkuhrman/AblePolecat/wiki/Getting-Started) section.
 
 ## About Able Polecat
 
