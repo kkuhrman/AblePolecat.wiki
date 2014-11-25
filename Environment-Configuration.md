@@ -42,14 +42,32 @@ Able Polecat requires some early binding as regards project directory structure.
 
 ### Core Class Library
 
-The Able Polecat core class library should be copied intact directly under your project's root directory (e.g. if _./project_ is your project's root directory the core class library should reside in _./projects/core_).
+The Able Polecat core class library should be copied intact directly under your project's root directory (e.g. if _./project_ is your project's root directory the core class library should reside in _./projects/core_). For most projects, it is best practice to follow this convention.
 
-@todo: project/etc/polecat/path.php
+There are cases where it is desirable to maintain one copy of the core library and share it across multiple projects. In these cases one need only define the core class library full path for the project in PHP in _./project/etc/polecat/conf/path.config_.
+
+For example, put the following code in a file saved at _./project/etc/polecat/conf/path.config_, where ./project is the root directory of your Able Polecat project:
+
+    /**
+     * Location of Able Polecat core class library.
+     */
+    if (!defined('ABLE_POLECAT_CORE')) {
+      $ABLE_POLECAT_CORE = '/full/path/to/AblePolecat/core';
+      define('ABLE_POLECAT_CORE', $ABLE_POLECAT_CORE);
+    }
+
+### etc Directory
 
 @todo: project/etc/polecat/conf/host.xml
 
+### Index File
+
 @todo: project/index.php
+
+### Overriding Web Server Configuration for a Project
 
 @todo: project/.htaccess
 
-@todo: project/core
+### Overriding PHP Configuration for a Project
+
+@todo: ./project/etc/polecat/conf/php.config
