@@ -1,9 +1,12 @@
 ## Technology Stack
 
 Able Polecat was built from the ground up to run on a LAMP, MAMP or WAMP technology stack with the following minimum requirements:
-  -- Apache HTTPD 2.2
-  -- MySql 5.1.73
-  -- PHP 5.3.3
+
+Apache HTTPD 2.2
+
+MySql 5.1.73
+
+PHP 5.3.3
 
 ### Apache Modules
 
