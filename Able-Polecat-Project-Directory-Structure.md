@@ -32,3 +32,8 @@ For example, put the following code in a file saved at _./project/etc/polecat/co
       $ABLE_POLECAT_CORE = '/full/path/to/AblePolecat/core';
       define('ABLE_POLECAT_CORE', $ABLE_POLECAT_CORE);
     }
+
+
+***
+Back: [System Requirements](https://github.com/kkuhrman/AblePolecat/wiki/System-Requirements)
+Next: [Configuring the Environment](https://github.com/kkuhrman/AblePolecat/wiki/Environment-Configuration)
