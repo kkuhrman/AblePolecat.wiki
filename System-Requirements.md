@@ -20,4 +20,4 @@ PHP 5.3.3
 
 
 ***
-Next: [Project Directory Structure](https://github.com/kkuhrman/AblePolecat/wiki/Able-Polecat-Project-Directory-Structure)
+**next**  [Web Server Environment](https://github.com/kkuhrman/AblePolecat/wiki/Web-Server-Configuration)
