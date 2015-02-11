@@ -18,3 +18,6 @@ PHP 5.3.3
 
 -- php_pdo_mysql
 
+
+***
+Next: [Project Directory Structure](https://github.com/kkuhrman/AblePolecat/wiki/Able-Polecat-Project-Directory-Structure)
