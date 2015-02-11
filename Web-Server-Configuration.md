@@ -47,3 +47,7 @@ In the example above, polecat will be the name of your alias (e.g. http://localh
 ### Overriding PHP Configuration for a Project
 
 @todo: ./project/etc/polecat/conf/php.config
+
+
+***
+[Project Directory Structure](https://github.com/kkuhrman/AblePolecat/wiki/Able-Polecat-Project-Directory-Structure)
