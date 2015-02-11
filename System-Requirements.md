@@ -20,4 +20,4 @@ PHP 5.3.3
 
 
 ***
-**next**  [Web Server Environment](https://github.com/kkuhrman/AblePolecat/wiki/Web-Server-Configuration)
+[Web Server Environment](https://github.com/kkuhrman/AblePolecat/wiki/Web-Server-Configuration)
