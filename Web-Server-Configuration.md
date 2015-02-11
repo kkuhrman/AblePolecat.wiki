@@ -1,4 +1,4 @@
-## Web Server Configuration
+## General
 
 It is believed that the most efficient web server configuration can be made in the _httpd.conf_ file. Some service providers restrict access to this file but allow users direct or indirect access to _httpd.include_. Otherwise, it may be possible to make configuration changes in .htaccess.
 
@@ -35,30 +35,6 @@ If your project will be in your web servers web root (e.g. _/var/www/htdocs_)or 
      </IfModule>
 
 In the example above, polecat will be the name of your alias (e.g. http://localhost/polecat).
-
-## Directory Structure
-
-Able Polecat requires some early binding as regards project directory structure.
-
-### Core Class Library
-
-The Able Polecat core class library should be copied intact directly under your project's root directory (e.g. if _./project_ is your project's root directory the core class library should reside in _./projects/core_). For most projects, it is best practice to follow this convention.
-
-There are cases where it is desirable to maintain one copy of the core library and share it across multiple projects. In these cases one need only define the core class library full path for the project in PHP in _./project/etc/polecat/conf/path.config_.
-
-For example, put the following code in a file saved at _./project/etc/polecat/conf/path.config_, where ./project is the root directory of your Able Polecat project:
-
-    /**
-     * Location of Able Polecat core class library.
-     */
-    if (!defined('ABLE_POLECAT_CORE')) {
-      $ABLE_POLECAT_CORE = '/full/path/to/AblePolecat/core';
-      define('ABLE_POLECAT_CORE', $ABLE_POLECAT_CORE);
-    }
-
-### etc Directory
-
-@todo: project/etc/polecat/conf/host.xml
 
 ### Index File
 
