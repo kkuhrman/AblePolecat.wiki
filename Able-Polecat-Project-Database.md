@@ -1,6 +1,4 @@
-If you have root access to the database server on your local machine, Able Polecat can create the project database and user for your project.
-
-Otherwise, the project database and user will need to be created manually by a database administrator.
+Able Polecat projects can share a database, but it is often desirable to use a different database and user for each project. The database(s) and user(s) can have any permitted names and these must be defined in the `<locaters>` section of the local project configuration file.
 
 To create the database user, the following SQL can be modified with the name of the database, user name, password etc.
 
@@ -15,4 +13,4 @@ To create the database user, the following SQL can be modified with the name of 
       ALTER, 
       LOCK TABLES, 
       CREATE TEMPORARY TABLES 
-    ON `polecat`.* TO 'polecat'@'localhost' IDENTIFIED BY 'password';
+    ON `databasename`.* TO 'username'@'localhost' IDENTIFIED BY 'password';
